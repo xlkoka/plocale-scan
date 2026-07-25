@@ -1,0 +1,14 @@
+{
+  "name": "plocale-scan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Louis L.",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/locale.ts && node --experimental-strip-types --check src/scripts.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
